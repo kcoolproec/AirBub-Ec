@@ -1,0 +1,22 @@
+AirCub Ec Gestión Técnica — PWA instalable
+========================================
+
+Incluye:
+- Formulario de informe técnico de instalación, desinstalación, reparación y mantenimiento.
+- Historial de informes y listado de clientes.
+- Fotos, checklist, mediciones y resumen WhatsApp.
+- Base de datos local IndexedDB (en este navegador/dispositivo).
+- Exportación/importación de respaldo JSON.
+- App web progresiva (PWA), iconos, manifest y caché offline.
+
+Instalación en Android:
+1. Aloja todos los archivos de esta carpeta en un sitio HTTPS (por ejemplo, tu hosting o servidor web).
+2. Abre la dirección en Google Chrome Android.
+3. Usa el botón "Instalar app" o menú ⋮ > Instalar aplicación / Añadir a pantalla de inicio.
+4. Abre la app instalada y guarda informes. La base de datos queda en ese dispositivo/navegador.
+
+IMPORTANTE:
+- La PWA requiere HTTPS o localhost para instalarse y usar service worker; abrir index.html directamente como archivo no habilita instalación PWA.
+- IndexedDB es una base de datos local, no nube. Para usar los mismos clientes e informes desde varios teléfonos o técnicos, se necesita una versión con servidor y base de datos central (por ejemplo Firebase/Supabase o backend propio).
+- Exporta respaldos JSON regularmente. Si se borran los datos del navegador o se pierde el dispositivo, los registros locales podrían perderse.
+- El PDF se obtiene con Imprimir > Guardar como PDF. El navegador puede variar ligeramente la paginación; se recomienda revisar vista previa de impresión.
